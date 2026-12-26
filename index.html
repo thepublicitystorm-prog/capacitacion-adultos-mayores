@@ -1,125 +1,146 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Capacitación digital para adultos mayores en Madrid — Luis Eduardo Chaparro Ch</title>
-<meta name="description" content="Clases presenciales de móvil y ordenador para adultos mayores en su domicilio en Madrid. Una clase de 75 minutos por 30 €. A su ritmo, con paciencia y sin tecnicismos.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta name="description" content="Clases presenciales de móvil, tableta y ordenador para adultos mayores en su domicilio en Madrid. Le enseño a su ritmo, con paciencia y sin tecnicismos. Llámeme: 650 362 108.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Archivo,system-ui,sans-serif;font-size:18px;line-height:1.55;color:#0b1020;background:#f6f8fc;text-align:center}
-a{text-decoration:none;color:#0a2a7d}main{max-width:680px;margin:0 auto;padding:0 16px 110px}
-nav{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid #dfe6ea}nav .in{max-width:680px;margin:0 auto;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.logo{font-weight:900;letter-spacing:.14em;font-size:20px}.logo span{color:#0c36a4}.perfil{font-size:14px;font-weight:700;border:1.5px solid #0c36a4;border-radius:999px;padding:6px 12px;white-space:nowrap}
-section{padding:34px 0 6px}.tag{display:inline-block;animation:entradaTag .7s ease-out both;background:#e8eefc;color:#0a2a7d;font-weight:800;font-size:15px;letter-spacing:.06em;padding:8px 14px;border-radius:999px}
-h1{font-size:min(38px,7.4vw);line-height:1.15;margin:18px 0 12px;font-weight:900;text-align:center}h1 em{color:#0c36a4;font-style:normal}h2{font-size:30px;line-height:1.2;margin:0 0 14px;font-weight:900}h2 em{color:#0c36a4;font-style:normal}h3{font-size:22px;margin:0 0 8px;font-weight:800}p{margin:0 0 14px}.sub{text-align:center;font-size:20px;color:#1e293b}
-
-.card{background:#fff;border:1px solid #dfe6ea;border-radius:20px;padding:24px 20px;margin:16px auto;box-shadow:0 8px 24px rgba(11,16,32,.06)}
-.audio{background:#0c36a4;color:#fff;border:0;border-radius:999px;font:inherit;font-weight:800;font-size:18px;padding:14px 24px;cursor:pointer;margin:10px auto 4px;transition:background .2s ease}.audio:active{background:#0a2a7d}
-details.grupo{background:#fff;border:2px solid #0c36a4;border-radius:20px;margin:16px auto;text-align:left;overflow:hidden}
-details.grupo>summary{list-style:none;cursor:pointer;font-size:22px;font-weight:900;color:#0b1020;padding:22px 20px;display:flex;align-items:center;gap:14px;transition:background .2s ease}
-details.grupo>summary::-webkit-details-marker{display:none}details.grupo>summary:hover{background:#e8eefc}details.grupo>summary::after{content:'▾';margin-left:auto;color:#0c36a4;font-size:26px}details.grupo[open]>summary::after{content:'▴'}
-.ico{flex:0 0 auto;width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:26px}
-.i1{background:#e8eefc}.i2{background:#ffe4e6}.i3{background:#dcfce7}.i4{background:#fef3c7}.i5{background:#ede9fe}
-.grupo .cuerpo{padding:0 20px 10px}.servicio{border-top:1px solid #dfe6ea;padding:16px 0 6px}.servicio h3{font-size:21px}.servicio p{margin:0 0 10px}
-.pack b.precio-pack{display:block;font-size:34px;color:#0a2a7d;line-height:1.1;margin:6px 0}
-.step .num{width:44px;height:44px;margin:0 auto 10px;border-radius:50%;background:#0c36a4;color:#fff;font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Archivo,system-ui,sans-serif;color:#0b1020;background:#fff;font-size:19px;line-height:1.55;padding-bottom:96px}
+a{color:#0a2a7d;text-decoration:none}
+nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #dfe6ea}
+nav .in{max-width:720px;margin:0 auto;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:900;letter-spacing:.14em;font-size:20px}.logo span{color:#0c36a4}
+nav .donde{font-size:16px;font-weight:700;color:#0a2a7d;text-align:right}
+.hero{min-height:calc(100svh - 57px);display:flex;align-items:flex-end;color:#fff;background:linear-gradient(180deg,rgba(6,24,74,.18) 0%,rgba(6,24,74,.55) 52%,rgba(4,18,58,.94) 100%),url('https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=1400&q=80&auto=format&fit=crop') center/cover no-repeat}
+.hero .in{max-width:720px;width:100%;margin:0 auto;padding:28px 20px 34px;text-align:center}
+.tag{display:inline-block;background:#ffd23f;color:#0b1020;font-weight:900;font-size:18px;letter-spacing:.06em;padding:10px 20px;border-radius:999px;animation:tagIn .8s ease-out both,pulso 2.4s ease-in-out 1s infinite}
+@keyframes tagIn{from{opacity:0;transform:translateY(-18px) scale(.92)}to{opacity:1;transform:none}}
+@keyframes pulso{0%,100%{box-shadow:0 0 0 0 rgba(255,210,63,.65)}50%{box-shadow:0 0 0 14px rgba(255,210,63,0)}}
+h1{font-size:min(44px,9vw);line-height:1.14;font-weight:900;margin:18px 0 12px;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.hero p{font-size:21px;font-weight:700;margin:0 0 20px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.btn{display:block;max-width:460px;margin:0 auto;background:#ffd23f;color:#0b1020;font-weight:900;font-size:24px;padding:18px 16px;border-radius:18px;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.btn small{display:block;font-size:17px;font-weight:700}
+section{padding:44px 16px}.wrap{max-width:680px;margin:0 auto;text-align:center}
+.alt{background:#eef3ff}.alt2{background:#fff7e0}
+h2{font-size:min(34px,7.6vw);line-height:1.2;margin:0 0 14px;font-weight:900}h2 em{color:#0c36a4;font-style:normal}
+.lead{font-size:20px;margin:0 auto 8px;max-width:560px}
+.card{background:#fff;border:1px solid #dfe6ea;border-radius:20px;padding:24px 20px;margin:16px auto;box-shadow:0 8px 24px rgba(11,16,32,.07);text-align:center}
+.card h3{font-size:24px;margin:0 0 8px}.card p{margin:8px 0}
+.audio{background:#0c36a4;color:#fff;border:0;border-radius:999px;font:inherit;font-weight:800;font-size:18px;padding:14px 24px;cursor:pointer;margin-top:12px}
+details.grupo{background:#fff;border:2px solid #d7e0f5;border-radius:20px;margin:16px auto;text-align:left;overflow:hidden;box-shadow:0 8px 24px rgba(11,16,32,.06)}
+details.grupo>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;font-size:22px;font-weight:900;padding:18px}
+details.grupo>summary::-webkit-details-marker{display:none}
+details.grupo>summary .flecha{margin-left:auto;font-size:26px;color:#0c36a4;transition:transform .3s}
+details.grupo[open]>summary .flecha{transform:rotate(180deg)}
+.ico{flex:0 0 auto;width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:30px}
+.i1{background:#dbe7ff}.i2{background:#ffe0e4}.i3{background:#d3f4dd}.i4{background:#ffedbe}.i5{background:#e6dcff}
+.grupo .cuerpo{padding:0 20px 12px}.servicio{border-top:1px solid #dfe6ea;padding:16px 2px}
+.servicio h3{font-size:21px;margin:0 0 6px;color:#0a2a7d}.servicio p{margin:0}
+.step .num{width:46px;height:46px;margin:0 auto 10px;border-radius:50%;background:#0c36a4;color:#fff;font-weight:900;font-size:22px;display:flex;align-items:center;justify-content:center}
+.pack{position:relative}.pack .precio{display:block;font-size:36px;font-weight:900;color:#0a2a7d;line-height:1.1;margin:6px 0}
+.pack.destacado{border:3px solid #f5b800;background:#fffdf4}
+.badge{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:#f5b800;color:#0b1020;font-weight:900;font-size:17px;padding:6px 18px;border-radius:999px;white-space:nowrap}
 .alerta{background:#e8eefc;border:2px solid #0c36a4}
-details.faq{background:#fff;border:1px solid #dfe6ea;border-radius:16px;padding:16px 18px;margin:12px auto;text-align:left}details.faq summary{font-weight:800;cursor:pointer}details.faq p{margin:10px 0 0}
-.btn-big{display:block;color:#fff;font-weight:900;font-size:24px;padding:20px 16px;border-radius:18px;margin:16px auto;max-width:520px;transition:filter .2s ease}.btn-big:hover{filter:brightness(1.08)}
-.btn-call{background:#0c36a4}.btn-wa{background:#15803d}.btn-num{display:block;font-size:28px;letter-spacing:.04em}
-footer{color:#334155;font-size:16px;padding:26px 16px 40px;max-width:680px;margin:0 auto}
-.wa-float{position:fixed;right:16px;bottom:16px;z-index:10;background:#15803d;color:#fff;width:56px;height:56px;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}.wa-float svg{width:30px;height:30px;fill:#fff;display:block}
-@media(max-width:480px){h1{font-size:7.4vw}h2{font-size:27px}main{padding:0 14px 110px}.card{padding:22px 16px}details.grupo>summary{font-size:20px;padding:18px 16px}}
-figure{margin:24px auto;max-width:560px}figure img{width:100%;height:auto;display:block;border-radius:20px;border:1px solid #dfe4e8;background:#fff}@keyframes entradaTag{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+details.faq{background:#fff;border:1px solid #dfe6ea;border-radius:16px;padding:16px 18px;margin:12px auto;text-align:left}
+details.faq>summary{cursor:pointer;font-weight:900;font-size:20px}
+details.faq p{margin:10px 0 4px}
+.contacto{background:#071a4d;color:#fff}.contacto h2 em{color:#ffd23f}
+.contacto .btn{margin-top:18px}
+footer{color:#334155;font-size:16px;padding:26px 16px 10px;max-width:680px;margin:0 auto;text-align:center}
+.fijo{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;max-width:680px;margin:0 auto;background:#0c36a4;color:#fff;font-weight:900;font-size:24px;text-align:center;padding:18px 12px;border-radius:18px;box-shadow:0 12px 30px rgba(4,18,58,.4)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.tag{animation:none}}
 </style></head><body>
-<nav><div class="in"><div class="logo">LE<span>CH</span></div><a class="perfil" href="https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/">Ver perfil profesional</a></div></nav>
-<main>
-<!-- 1. Portada -->
-<section id="portada">
+<nav><div class="in"><div class="logo">LE<span>CH</span></div><div class="donde">En su domicilio · Madrid</div></div></nav>
+<header class="hero"><div class="in">
 <span class="tag">Clases Presenciales</span>
-<h1>Aprenda a Usar<br>su Móvil y su Ordenador<br><em>Sin Miedo</em></h1>
-
-<figure><img id="fotoServicio" alt="Persona mayor aprendiendo a usar el móvil con ayuda, en un ambiente cálido y familiar"></figure><p class="sub">En su domicilio en Madrid.</p>
-<p>Clases uno a uno para adultos mayores.<br>A su ritmo. Con paciencia. Sin tecnicismos.</p>
-<button class="audio" id="audioBtn" type="button">▶ Escuchar el audio</button>
-</section>
-<!-- 2. Quiénes somos -->
-<section id="quienes-somos"><h2>Quiénes <em>somos</em></h2>
-<div class="card"><h3>Luis Eduardo Chaparro Ch</h3><p><b>Estratega Digital</b></p>
+<h1>Aprenda a usar su móvil, tableta y ordenador sin miedo</h1>
+<p>Voy a su casa en Madrid y le enseño a su ritmo.</p>
+<a class="btn" href="tel:+34650362108">📞 Llámeme: 650 362 108<small>Le atiendo yo, en persona</small></a>
+</div></header>
+<main>
+<section><div class="wrap rv"><h2>Quién <em>soy</em></h2>
+<div class="card"><h3>Luis Eduardo Chaparro Ch</h3>
+<p><b>Estratega Digital</b></p>
 <p>LECH · Diseño Gráfico y Publicidad.</p>
-<p>Más de 25 años creando marcas y proyectos digitales.</p>
+<p>Llevo más de 25 años creando marcas y proyectos digitales.</p>
 <p>Le enseño uno a uno, en persona.</p>
-<p>Sin prisas. Sin palabras difíciles.</p>
-<p>Usted practica con su propio móvil u ordenador.</p></div></section>
-<!-- 3. ¿Le ha pasado? -->
-<section id="le-ha-pasado"><h2>¿Le ha <em>pasado</em>?</h2>
-<div class="card"><p>¿Le da miedo tocar un botón y estropear algo?</p><p>¿No sabe si un mensaje es de verdad o es una estafa?</p><p>¿Le piden hacer un trámite por internet y no sabe por dónde empezar?</p><p>¿Quiere ver a su familia por videollamada y no lo consigue?</p><p><b>No es culpa suya. Nadie se lo ha explicado con calma.</b></p><p>Para eso estamos.</p></div></section>
-<!-- 4. Servicios: 5 botones desplegables, 12 necesidades -->
-<section id="servicios"><h2>En qué podemos <em>ayudarle</em></h2><p>Toque un botón grande para ver los temas.<br>Usted elige por dónde empezar.</p>
-<details class="grupo"><summary><span class="ico i1" aria-hidden="true">📱</span>Empezar y hablar con su familia</summary><div class="cuerpo">
-<div class="servicio"><h3>1. Empezar desde cero</h3><p>Aprenderá a encender y cargar su aparato, usar la pantalla, el teclado y el ratón, y conectarse al WiFi cuidando sus datos.</p><p>También ajustaremos el volumen y la letra grande, y practicará a abrir y cerrar aplicaciones hasta hacerlo usted solo.</p></div>
-<div class="servicio"><h3>2. Hablar con su familia</h3><p>Aprenderá a usar WhatsApp: mensajes, audios, fotos, grupos y videollamadas con sus contactos.</p><p>También leerá su correo y sus SMS, practicando con su familia real hasta que usted lo haga sin ayuda.</p></div>
+<p>Sin prisas y sin palabras difíciles.</p>
+<p>Usted practica con su propio móvil, tableta u ordenador.</p>
+<button class="audio" id="audioBtn" type="button">▶ Escuchar el audio</button></div></div></section>
+<section class="alt"><div class="wrap rv"><h2>¿Le ha <em>pasado</em>?</h2>
+<div class="card"><p>¿Le da miedo tocar un botón y estropear algo?</p>
+<p>¿No sabe si un mensaje es de verdad o una estafa?</p>
+<p>¿Le gustaría ver a su familia por videollamada?</p>
+<p>Para eso estoy yo: le acompaño paso a paso.</p></div></div></section>
+<section><div class="wrap rv"><h2>En qué puedo <em>ayudarle</em></h2>
+<p class="lead">Pulse una tarjeta para ver lo que aprenderá.</p>
+<details class="grupo" open><summary><span class="ico i1" aria-hidden="true">📱</span>Empezar y hablar con su familia<span class="flecha">▾</span></summary><div class="cuerpo">
+<div class="servicio"><h3>1. Empezar desde cero</h3><p>Aprenderá a encender y cargar su aparato, usar la pantalla táctil, el volumen y el brillo, conectarse al wifi y hacer sus primeras llamadas.</p></div>
+<div class="servicio"><h3>2. Hablar con su familia</h3><p>Aprenderá a usar WhatsApp: mensajes, audios, fotos y videollamadas. También le enseñaré Zoom, Meet y el correo electrónico.</p></div>
 </div></details>
-<details class="grupo"><summary><span class="ico i2" aria-hidden="true">🛡️</span>Seguridad y trámites</summary><div class="cuerpo">
-<div class="servicio"><h3>3. Evitar estafas</h3><p>Aprenderá a reconocer mensajes y llamadas falsas, cuidar sus contraseñas y su privacidad, bloquear números y activar la verificación en 2 pasos.</p><p>También sabrá qué hacer si pierde el móvil o sufre un fraude, revisando ejemplos reales con usted.</p></div>
-<div class="servicio"><h3>4. Hacer trámites</h3><p>Aprenderá a usar Cl@ve, el certificado digital y el DNIe para entrar en la Seguridad Social, Hacienda y la DGT.</p><p>También pedirá el padrón y sus citas, y descargará sus documentos tecleando siempre usted sus claves.</p></div>
+<details class="grupo"><summary><span class="ico i2" aria-hidden="true">🛡️</span>Seguridad y trámites<span class="flecha">▾</span></summary><div class="cuerpo">
+<div class="servicio"><h3>3. Evitar estafas</h3><p>Aprenderá a reconocer mensajes y llamadas falsas, proteger sus contraseñas y no compartir nunca sus datos ni sus códigos.</p></div>
+<div class="servicio"><h3>4. Trámites y citas sin salir de casa</h3><p>Le ayudaré con su cita médica, su certificado digital, su Cl@ve y sus gestiones con la Administración, paso a paso y con usted delante.</p></div>
+<div class="servicio"><h3>5. Banco y compras con seguridad</h3><p>Le enseñaré a consultar su banco y a comprar por internet con seguridad, sin compartir nunca sus claves con nadie.</p></div>
 </div></details>
-<details class="grupo"><summary><span class="ico i3" aria-hidden="true">❤️</span>Salud, dinero y organización</summary><div class="cuerpo">
-<div class="servicio"><h3>5. Cuidar su salud</h3><p>Aprenderá a pedir su cita médica y a usar la tarjeta sanitaria virtual, su receta y sus resultados.</p><p>También dejaremos sus recordatorios y contactos de emergencia preparados, con accesos grandes y claros.</p></div>
-<div class="servicio"><h3>6. Su dinero y sus compras</h3><p>Entenderá la banca por internet, Bizum y el pago con el móvil, y aprenderá a comprar con seguridad y hacer devoluciones.</p><p>También revisará sus suscripciones, y recuerde: nunca operamos su banco por usted.</p></div>
-<div class="servicio"><h3>7. Moverse y organizarse</h3><p>Aprenderá a usar mapas y transporte, pedir taxi, preparar viajes y comprar entradas.</p><p>También usará el calendario, las alarmas y las notas, y leerá códigos QR practicando con un trayecto real suyo.</p></div>
+<details class="grupo"><summary><span class="ico i3" aria-hidden="true">📸</span>Fotos, ocio y aplicaciones<span class="flecha">▾</span></summary><div class="cuerpo">
+<div class="servicio"><h3>6. Fotos y recuerdos</h3><p>Aprenderá a hacer fotos y vídeos, guardarlos, ordenarlos y compartirlos con su familia sin perderlos.</p></div>
+<div class="servicio"><h3>7. Aplicaciones útiles y ocio</h3><p>Le instalaré y le enseñaré aplicaciones de transporte, mapas, tiempo, noticias, música y televisión, según lo que a usted le guste.</p></div>
 </div></details>
-<details class="grupo"><summary><span class="ico i4" aria-hidden="true">🖼️</span>Fotos, ocio y ordenador</summary><div class="cuerpo">
-<div class="servicio"><h3>8. Sus fotos</h3><p>Aprenderá a hacer fotos, ordenarlas, enviarlas e imprimirlas, y a guardarlas en la nube para no perderlas.</p><p>También liberará espacio y pasará sus fotos al cambiar de móvil, dejando sus recuerdos a salvo.</p></div>
-<div class="servicio"><h3>9. Entretenerse</h3><p>Aprenderá a usar YouTube, la música y la radio, leer la prensa y libros, y usar las redes sociales con cuidado.</p><p>También verá la televisión y conectará altavoces, dejando sus favoritos a un solo toque.</p></div>
-<div class="servicio"><h3>10. Su ordenador</h3><p>Aprenderá a ordenar carpetas, usar el navegador y un USB, imprimir y escanear.</p><p>También escribirá en Word, usará Excel y abrirá archivos PDF, trabajando con sus documentos reales.</p></div>
+<details class="grupo"><summary><span class="ico i4" aria-hidden="true">💻</span>Ordenador y organización<span class="flecha">▾</span></summary><div class="cuerpo">
+<div class="servicio"><h3>8. Ordenador sin miedo</h3><p>Aprenderá a usar el ratón y el teclado, abrir programas, guardar archivos y navegar por internet con confianza.</p></div>
+<div class="servicio"><h3>9. Contactos, calendario y recordatorios</h3><p>Le organizaré sus contactos y le enseñaré a poner alarmas y recordatorios para sus citas y sus medicamentos.</p></div>
 </div></details>
-<details class="grupo"><summary><span class="ico i5" aria-hidden="true">🤖</span>Inteligencia artificial y ayuda puntual</summary><div class="cuerpo">
-<div class="servicio"><h3>11. Inteligencia artificial y voz</h3><p>Aprenderá a hablarle al móvil por voz, redactar textos y traducir con ayuda de la inteligencia artificial.</p><p>También aprenderá a detectar bulos y noticias falsas, comprobando siempre las respuestas.</p></div>
-<div class="servicio"><h3>12. Ayuda puntual</h3><p>Si tiene un equipo nuevo, una duda concreta o un problema de seguridad, venimos a su casa y lo resolvemos con usted.</p><p>Además se lo explicamos con calma, para que la próxima vez sepa hacerlo usted.</p></div>
+<details class="grupo"><summary><span class="ico i5" aria-hidden="true">🔧</span>Configuración y problemas<span class="flecha">▾</span></summary><div class="cuerpo">
+<div class="servicio"><h3>10. Configurar su aparato a su medida</h3><p>Le dejaré la letra más grande, el sonido a su gusto y la pantalla sencilla, para que todo le resulte fácil de ver y de tocar.</p></div>
+<div class="servicio"><h3>11. Resolver problemas frecuentes</h3><p>Le enseñaré qué hacer si su aparato va lento, se queda sin espacio o una aplicación deja de funcionar.</p></div>
+<div class="servicio"><h3>12. Actualizaciones y copias de seguridad</h3><p>Le actualizaré su aparato y le dejaré una copia de seguridad, para que sus fotos y sus contactos estén a salvo.</p></div>
 </div></details>
-</section>
-<!-- 5. Oferta -->
-<section id="precios"><h2>Precios</h2><p>Sin sorpresas. Usted elige.</p>
-
-<div class="card pack"><h3>1 clase de 75 minutos</h3><b class="precio-pack">30 €</b><p>Una clase completa. En su domicilio.</p></div>
-<div class="card pack"><h3>4 clases</h3><b class="precio-pack">110 €</b><p>Para avanzar paso a paso.</p></div>
-<div class="card pack"><h3>8 clases</h3><b class="precio-pack">200 €</b><p>Para ganar seguridad y autonomía.</p></div>
-<div class="card pack"><h3>Acompañamiento mensual</h3><b class="precio-pack">35 €/mes</b><p>Una sesión corta cada mes.</p><p>Y sus dudas por WhatsApp, en un horario fijo.</p></div>
-</section>
-<!-- 6. Cómo funciona -->
-<section id="como-funciona"><h2>Cómo <em>funciona</em></h2>
-<div class="card step"><div class="num">1</div><h3>Llámenos o escríbanos</h3><p>Por teléfono o por WhatsApp. Nos cuenta qué necesita.</p></div>
-
-<div class="card step"><div class="num">2</div><h3>Usted elige</h3><p>Una clase, un paquete de clases o el acompañamiento mensual.</p></div>
-<div class="card step"><div class="num">3</div><h3>Usted practica y avanza</h3><p>Con su móvil u ordenador. A su ritmo. Sin miedo.</p></div>
-</section>
-<!-- 7. Seguridad -->
-<section id="seguridad"><h2>Su <em>seguridad</em></h2>
-<div class="card alerta"><p><b>Nunca le pediremos sus claves.</b></p><p><b>Nunca operaremos su banco.</b></p><p>Sus contraseñas son solo suyas.</p><p>Usted las teclea siempre.</p><p>Si alguien le pide una clave, desconfíe.</p><p>Ni siquiera nosotros debemos conocerla.</p></div></section>
-<!-- 8. Hijos y familiares -->
-<section id="familiares"><h2>Para hijos y <em>familiares</em></h2>
-<div class="card"><p>¿Su madre o su padre necesita ayuda con el móvil?</p><p>Puede llamarnos o escribirnos usted.</p><p>Le explicamos cómo funciona.</p><p>La clase es presencial. En un lugar de confianza: su casa.</p><p>Con paciencia. Sin tecnicismos. Sin prisas.</p></div></section>
-<!-- 9. Preguntas frecuentes -->
-<section id="faq"><h2>Preguntas <em>frecuentes</em></h2>
-<details class="faq"><summary>¿Dónde son las clases?</summary><p>En su domicilio en Madrid. Es un servicio presencial.</p></details>
-<details class="faq"><summary>¿Cuánto cuesta?</summary><p>Una clase de 75 minutos cuesta 30 €. Cuatro clases, 110 €. Ocho clases, 200 €.</p></details>
-<details class="faq"><summary>¿Qué incluye el acompañamiento mensual?</summary><p>Cuesta 35 €/mes. Incluye una sesión corta cada mes y resolver sus dudas por WhatsApp en un horario fijo.</p></details>
-
-<details class="faq"><summary>¿Necesito saber algo antes?</summary><p>No. Puede empezar desde cero.</p></details>
-<details class="faq"><summary>¿Me pedirán mis claves?</summary><p>Nunca. Sus claves las teclea usted. Y nunca operamos su banco.</p></details>
-<details class="faq"><summary>¿Puedo pedir ayuda para mi madre o mi padre?</summary><p>Sí. Llámenos o escríbanos por WhatsApp y se lo explicamos.</p></details>
-</section>
-<!-- 10. Contacto -->
-<section id="contacto"><h2>Contacto</h2>
-<p>Llámenos o escríbanos por WhatsApp.</p><p>Le atendemos con calma.</p>
-<a class="btn-big btn-call" href="tel:+34650362108">📞 Llamar<span class="btn-num">650 362 108</span></a>
-<a class="btn-big btn-wa" href="https://wa.me/34650362108?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20para%20adultos%20mayores">💬 WhatsApp<span class="btn-num">650 362 108</span></a>
-<p>Presencial · En su domicilio en Madrid</p></section>
+</div></section>
+<section class="alt2"><div class="wrap rv"><h2>Cómo <em>trabajo</em></h2>
+<div class="card step"><div class="num">1</div><h3>Me llama y me cuenta qué necesita</h3><p>Usted me llama al 650 362 108 y me cuenta qué le gustaría aprender.</p></div>
+<div class="card step"><div class="num">2</div><h3>Voy a su domicilio en Madrid</h3><p>Acudo a su casa el día y a la hora que usted elija.</p></div>
+<div class="card step"><div class="num">3</div><h3>Aprende practicando conmigo</h3><p>Le enseño con su propio aparato y le dejo una guía sencilla para practicar.</p></div>
+</div></section>
+<section><div class="wrap rv"><h2>Precios <em>claros</em></h2>
+<p class="lead">Cada clase dura una hora, en su domicilio en Madrid.</p>
+<div class="card pack"><h3>1 clase</h3><span class="precio">35 €</span><p>Ideal para resolver una duda concreta.</p></div>
+<div class="card pack destacado"><span class="badge">⭐ Recomendado</span><h3>4 clases</h3><span class="precio">120 €</span><p>30 € por clase. Es la opción que más eligen mis alumnos.</p></div>
+<div class="card pack"><h3>8 clases</h3><span class="precio">200 €</span><p>25 € por clase, para aprender con calma y a fondo.</p></div>
+<div class="card pack"><h3>Acompañamiento mensual</h3><span class="precio">60 €/mes</span><p>Una visita al mes y sus dudas por teléfono entre visita y visita.</p></div>
+<p>El desplazamiento dentro de Madrid está incluido.</p>
+</div></section>
+<section class="alt"><div class="wrap rv"><h2>Su seguridad, <em>primero</em></h2>
+<div class="card alerta"><p>Yo nunca le pediré sus contraseñas ni sus códigos.</p>
+<p>Usted siempre estará delante cuando yo toque su aparato.</p>
+<p>Si alguien le pide un código por teléfono, cuelgue: es una estafa.</p></div></div></section>
+<section><div class="wrap rv"><h2>Preguntas <em>frecuentes</em></h2>
+<details class="faq"><summary>¿Necesito saber algo antes de empezar?</summary><p>No. Empiezo desde cero con usted, a su ritmo y sin tecnicismos.</p></details>
+<details class="faq"><summary>¿Qué ocurre en la primera visita?</summary><p>Le visito en su domicilio, escucho lo que necesita y le propongo un plan sencillo, sin compromiso.</p></details>
+<details class="faq"><summary>¿Dónde doy las clases?</summary><p>En su domicilio en Madrid, con su propio móvil, tableta u ordenador.</p></details>
+<details class="faq"><summary>¿Puedo cambiar el día de una clase?</summary><p>Sí. Usted me llama y buscamos otro día que le venga bien.</p></details>
+<details class="faq"><summary>¿Qué pasa si se me olvida lo aprendido?</summary><p>Le dejo una guía sencilla y repasamos lo que usted necesite en la siguiente clase.</p></details>
+</div></section>
+<section class="contacto"><div class="wrap rv"><h2>¿Empezamos <em>cuando usted quiera</em>?</h2>
+<p>Llámeme y me cuenta qué le gustaría aprender.</p>
+<p>Le atiendo de lunes a sábado, de 9:00 a 20:00.</p>
+<p>Trabajo en su domicilio en Madrid.</p>
+<a class="btn" href="tel:+34650362108">📞 Llámeme: 650 362 108</a>
+</div></section>
 </main>
-<footer>LECH · Diseño Gráfico y Publicidad<br>Luis Eduardo Chaparro Ch — Estratega Digital</footer>
-<a class="wa-float" href="https://wa.me/34650362108?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20para%20adultos%20mayores" aria-label="Escribir por WhatsApp al 650362108"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.4-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></a>
+<footer><p>Luis Eduardo Chaparro Ch · LECH</p><p>Clases presenciales en su domicilio en Madrid.</p><p>Teléfono: <a href="tel:+34650362108">650 362 108</a></p></footer>
+<a class="fijo" href="tel:+34650362108">📞 Llámeme: 650 362 108</a>
 <script>
-function cargarAsset(nombre,tipo,cb){fetch('https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/assets/'+nombre).then(function(r){return r.text();}).then(function(b64){var bin=atob(b64.replace(/\s/g,''));var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++){bytes[i]=bin.charCodeAt(i);}cb(URL.createObjectURL(new Blob([bytes],{type:tipo})));}).catch(function(){});}
-
-cargarAsset('asset-27.b64','image/jpeg',function(url){document.getElementById('fotoServicio').src=url;});(function(){var btn=document.getElementById('audioBtn');var audio=null;btn.addEventListener('click',function(){if(audio){if(audio.paused){audio.play();btn.textContent='⏸ Pausar el audio';}else{audio.pause();btn.textContent='▶ Escuchar el audio';}return;}btn.textContent='Cargando el audio…';cargarAsset('asset-29.b64','audio/mpeg',function(url){audio=new Audio(url);audio.onended=function(){btn.textContent='▶ Escuchar el audio';};audio.play();btn.textContent='⏸ Pausar el audio';});});})();
-</script>
-</body></html>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var btn=document.getElementById('audioBtn');
+btn.addEventListener('click',function(){
+ if(!('speechSynthesis' in window)){btn.textContent='Su aparato no puede reproducir el audio';return}
+ if(speechSynthesis.speaking){speechSynthesis.cancel();btn.textContent='▶ Escuchar el audio';return}
+ var u=new SpeechSynthesisUtterance('Hola, soy Luis Eduardo Chaparro. Voy a su domicilio en Madrid y le enseño a usar su móvil, su tableta y su ordenador sin miedo, a su ritmo y con paciencia. Llámeme al 650 362 108.');
+ u.lang='es-ES';u.rate=.95;
+ u.onend=function(){btn.textContent='▶ Escuchar el audio'};
+ btn.textContent='⏸ Detener el audio';speechSynthesis.speak(u);
+});
+</script></body></html>
