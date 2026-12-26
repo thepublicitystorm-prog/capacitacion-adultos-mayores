@@ -28,7 +28,7 @@ details.faq{background:#fff;border:1px solid #dfe6ea;border-radius:16px;padding:
 footer{color:#334155;font-size:16px;padding:26px 16px 40px;max-width:680px;margin:0 auto}
 .wa-float{position:fixed;right:16px;bottom:16px;z-index:10;background:#15803d;color:#fff;width:56px;height:56px;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}.wa-float svg{width:30px;height:30px;fill:#fff;display:block}
 @media(max-width:480px){h1{font-size:7.4vw}h2{font-size:27px}main{padding:0 14px 110px}.card{padding:22px 16px}details.grupo>summary{font-size:20px;padding:18px 16px}}
-@keyframes entradaTag{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+figure{margin:24px auto;max-width:560px}figure img{width:100%;height:auto;display:block;border-radius:20px;border:1px solid #dfe4e8;background:#fff}@keyframes entradaTag{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style></head><body>
 <nav><div class="in"><div class="logo">LE<span>CH</span></div><a class="perfil" href="https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/">Ver perfil profesional</a></div></nav>
 <main>
@@ -37,7 +37,7 @@ footer{color:#334155;font-size:16px;padding:26px 16px 40px;max-width:680px;margi
 <span class="tag">Clases Presenciales</span>
 <h1>Aprenda a Usar<br>su Móvil y su Ordenador<br><em>Sin Miedo</em></h1>
 
-<p class="sub">En su domicilio en Madrid.</p>
+<figure><img id="fotoServicio" alt="Persona mayor aprendiendo a usar el móvil con ayuda, en un ambiente cálido y familiar"></figure><p class="sub">En su domicilio en Madrid.</p>
 <p>Clases uno a uno para adultos mayores.<br>A su ritmo. Con paciencia. Sin tecnicismos.</p>
 <button class="audio" id="audioBtn" type="button">▶ Escuchar el audio</button>
 </section>
@@ -120,6 +120,6 @@ footer{color:#334155;font-size:16px;padding:26px 16px 40px;max-width:680px;margi
 <script>
 function cargarAsset(nombre,tipo,cb){fetch('https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/assets/'+nombre).then(function(r){return r.text();}).then(function(b64){var bin=atob(b64.replace(/\s/g,''));var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++){bytes[i]=bin.charCodeAt(i);}cb(URL.createObjectURL(new Blob([bytes],{type:tipo})));}).catch(function(){});}
 
-(function(){var btn=document.getElementById('audioBtn');var audio=null;btn.addEventListener('click',function(){if(audio){if(audio.paused){audio.play();btn.textContent='⏸ Pausar el audio';}else{audio.pause();btn.textContent='▶ Escuchar el audio';}return;}btn.textContent='Cargando el audio…';cargarAsset('asset-29.b64','audio/mpeg',function(url){audio=new Audio(url);audio.onended=function(){btn.textContent='▶ Escuchar el audio';};audio.play();btn.textContent='⏸ Pausar el audio';});});})();
+cargarAsset('asset-27.b64','image/jpeg',function(url){document.getElementById('fotoServicio').src=url;});(function(){var btn=document.getElementById('audioBtn');var audio=null;btn.addEventListener('click',function(){if(audio){if(audio.paused){audio.play();btn.textContent='⏸ Pausar el audio';}else{audio.pause();btn.textContent='▶ Escuchar el audio';}return;}btn.textContent='Cargando el audio…';cargarAsset('asset-29.b64','audio/mpeg',function(url){audio=new Audio(url);audio.onended=function(){btn.textContent='▶ Escuchar el audio';};audio.play();btn.textContent='⏸ Pausar el audio';});});})();
 </script>
 </body></html>
