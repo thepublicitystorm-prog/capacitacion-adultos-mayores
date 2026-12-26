@@ -1,6 +1,6 @@
 # Capacitación digital para adultos mayores
 
-Clases presenciales uno a uno en su domicilio en Madrid. Primera visita de 30 minutos gratis. A su ritmo, con paciencia y sin tecnicismos.
+Clases presenciales uno a uno en su domicilio en Madrid. A su ritmo, con paciencia y sin tecnicismos.
 
 - **Teléfono y WhatsApp:** 650362108
 - **Perfil profesional:** https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/
@@ -20,7 +20,6 @@ Clases presenciales uno a uno en su domicilio en Madrid. Primera visita de 30 mi
 
 ## Precios
 
-- Primera visita de 30 minutos: gratis
 - 1 clase de 75 minutos: 30 €
 - 4 clases: 110 €
 - 8 clases: 200 €
