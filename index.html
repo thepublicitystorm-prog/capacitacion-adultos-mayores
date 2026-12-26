@@ -10,7 +10,7 @@ nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #df
 nav .in{max-width:720px;margin:0 auto;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .logo{font-weight:900;letter-spacing:.14em;font-size:20px}.logo span{color:#0c36a4}
 nav .donde{font-size:16px;font-weight:700;color:#0a2a7d;text-align:right}
-.hero{min-height:calc(100svh - 57px);display:flex;align-items:flex-end;color:#fff;background:linear-gradient(180deg,rgba(6,24,74,.18) 0%,rgba(6,24,74,.55) 52%,rgba(4,18,58,.94) 100%),url('https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=1400&q=80&auto=format&fit=crop') center/cover no-repeat}
+.hero{min-height:calc(100svh - 57px);display:flex;align-items:flex-end;color:#fff;background:linear-gradient(180deg,rgba(6,24,74,.15) 0%,rgba(6,24,74,.55) 52%,rgba(4,18,58,.94) 100%),url('https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=1400&q=80&auto=format&fit=crop') center/cover no-repeat}
 .hero .in{max-width:720px;width:100%;margin:0 auto;padding:28px 20px 34px;text-align:center}
 .tag{display:inline-block;background:#ffd23f;color:#0b1020;font-weight:900;font-size:18px;letter-spacing:.06em;padding:10px 20px;border-radius:999px;animation:tagIn .8s ease-out both,pulso 2.4s ease-in-out 1s infinite}
 @keyframes tagIn{from{opacity:0;transform:translateY(-18px) scale(.92)}to{opacity:1;transform:none}}
@@ -23,6 +23,8 @@ section{padding:44px 16px}.wrap{max-width:680px;margin:0 auto;text-align:center}
 .alt{background:#eef3ff}.alt2{background:#fff7e0}
 h2{font-size:min(34px,7.6vw);line-height:1.2;margin:0 0 14px;font-weight:900}h2 em{color:#0c36a4;font-style:normal}
 .lead{font-size:20px;margin:0 auto 8px;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:16px 0 4px}
+.chip{background:#fff;border:2px solid #0c36a4;color:#0a2a7d;font-weight:800;border-radius:999px;padding:8px 16px;font-size:17px}
 .card{background:#fff;border:1px solid #dfe6ea;border-radius:20px;padding:24px 20px;margin:16px auto;box-shadow:0 8px 24px rgba(11,16,32,.07);text-align:center}
 .card h3{font-size:24px;margin:0 0 8px}.card p{margin:8px 0}
 .audio{background:#0c36a4;color:#fff;border:0;border-radius:999px;font:inherit;font-weight:800;font-size:18px;padding:14px 24px;cursor:pointer;margin-top:12px}
@@ -36,6 +38,7 @@ details.grupo[open]>summary .flecha{transform:rotate(180deg)}
 .grupo .cuerpo{padding:0 20px 12px}.servicio{border-top:1px solid #dfe6ea;padding:16px 2px}
 .servicio h3{font-size:21px;margin:0 0 6px;color:#0a2a7d}.servicio p{margin:0}
 .step .num{width:46px;height:46px;margin:0 auto 10px;border-radius:50%;background:#0c36a4;color:#fff;font-weight:900;font-size:22px;display:flex;align-items:center;justify-content:center}
+ol.pasos{text-align:left;max-width:520px;margin:14px auto;padding-left:28px;font-size:20px}ol.pasos li{margin:10px 0}
 .pack{position:relative}.pack .precio{display:block;font-size:36px;font-weight:900;color:#0a2a7d;line-height:1.1;margin:6px 0}
 .pack.destacado{border:3px solid #f5b800;background:#fffdf4}
 .badge{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:#f5b800;color:#0b1020;font-weight:900;font-size:17px;padding:6px 18px;border-radius:999px;white-space:nowrap}
@@ -43,31 +46,29 @@ details.grupo[open]>summary .flecha{transform:rotate(180deg)}
 details.faq{background:#fff;border:1px solid #dfe6ea;border-radius:16px;padding:16px 18px;margin:12px auto;text-align:left}
 details.faq>summary{cursor:pointer;font-weight:900;font-size:20px}
 details.faq p{margin:10px 0 4px}
-.contacto{background:#071a4d;color:#fff}.contacto h2 em{color:#ffd23f}
-.contacto .btn{margin-top:18px}
+.contacto{background:#071a4d;color:#fff}.contacto h2 em{color:#ffd23f}.contacto .btn{margin-top:18px}
 footer{color:#334155;font-size:16px;padding:26px 16px 10px;max-width:680px;margin:0 auto;text-align:center}
 .fijo{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;max-width:680px;margin:0 auto;background:#0c36a4;color:#fff;font-weight:900;font-size:24px;text-align:center;padding:18px 12px;border-radius:18px;box-shadow:0 12px 30px rgba(4,18,58,.4)}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.tag{animation:none}}
 </style></head><body>
 <nav><div class="in"><div class="logo">LE<span>CH</span></div><div class="donde">En su domicilio · Madrid</div></div></nav>
 <header class="hero"><div class="in">
 <span class="tag">Clases Presenciales</span>
 <h1>Aprenda a usar su móvil, tableta y ordenador sin miedo</h1>
-<p>Voy a su casa en Madrid y le enseño a su ritmo.</p>
+<p>Clases presenciales en su domicilio en Madrid.</p>
 <a class="btn" href="tel:+34650362108">📞 Llámeme: 650 362 108<small>Le atiendo yo, en persona</small></a>
 </div></header>
 <main>
+<section class="alt"><div class="wrap rv"><div class="chips"><span class="chip">✅ Clases presenciales</span><span class="chip">🏠 En su domicilio</span><span class="chip">🐢 A su ritmo</span><span class="chip">📍 Madrid capital</span></div>
+<p class="lead">Voy a su casa y le enseño paso a paso, con su propio móvil u ordenador y sin palabras difíciles.</p></div></section>
 <section><div class="wrap rv"><h2>Quién <em>soy</em></h2>
-<div class="card"><h3>Luis Eduardo Chaparro Ch</h3>
-<p><b>Estratega Digital</b></p>
+<div class="card"><h3>Luis Eduardo Chaparro Ch</h3><p><b>Estratega Digital</b></p>
 <p>LECH · Diseño Gráfico y Publicidad.</p>
 <p>Llevo más de 25 años creando marcas y proyectos digitales.</p>
 <p>Le enseño uno a uno, en persona.</p>
 <p>Sin prisas y sin palabras difíciles.</p>
-<p>Usted practica con su propio móvil, tableta u ordenador.</p>
-<button class="audio" id="audioBtn" type="button">▶ Escuchar el audio</button></div></div></section>
+<button class="audio" type="button" data-audio="Hola, soy Luis Eduardo Chaparro. Voy a su domicilio en Madrid y le enseño a usar su móvil, su tableta y su ordenador sin miedo, a su ritmo y con paciencia. Llámeme al 650 362 108.">▶ Escuchar el audio</button></div></div></section>
 <section class="alt"><div class="wrap rv"><h2>¿Le ha <em>pasado</em>?</h2>
 <div class="card"><p>¿Le da miedo tocar un botón y estropear algo?</p>
 <p>¿No sabe si un mensaje es de verdad o una estafa?</p>
@@ -75,41 +76,45 @@ footer{color:#334155;font-size:16px;padding:26px 16px 10px;max-width:680px;margi
 <p>Para eso estoy yo: le acompaño paso a paso.</p></div></div></section>
 <section><div class="wrap rv"><h2>En qué puedo <em>ayudarle</em></h2>
 <p class="lead">Pulse una tarjeta para ver lo que aprenderá.</p>
-<details class="grupo" open><summary><span class="ico i1" aria-hidden="true">📱</span>Empezar y hablar con su familia<span class="flecha">▾</span></summary><div class="cuerpo">
-<div class="servicio"><h3>1. Empezar desde cero</h3><p>Aprenderá a encender y cargar su aparato, usar la pantalla táctil, el volumen y el brillo, conectarse al wifi y hacer sus primeras llamadas.</p></div>
-<div class="servicio"><h3>2. Hablar con su familia</h3><p>Aprenderá a usar WhatsApp: mensajes, audios, fotos y videollamadas. También le enseñaré Zoom, Meet y el correo electrónico.</p></div>
+<details class="grupo" open><summary><span class="ico i1" aria-hidden="true">📱</span>Su móvil, paso a paso<span class="flecha">▾</span></summary><div class="cuerpo">
+<div class="servicio"><h3>1. Primeros pasos</h3><p>Encender, cargar, pantalla táctil, volumen, brillo, wifi, datos y llamadas.</p></div>
+<div class="servicio"><h3>2. WhatsApp y videollamadas</h3><p>Mensajes, audios, fotos y videollamadas con su familia.</p></div>
+<div class="servicio"><h3>3. Fotos y recuerdos</h3><p>Hacer, guardar, ordenar y compartir sus fotos sin perderlas.</p></div>
 </div></details>
-<details class="grupo"><summary><span class="ico i2" aria-hidden="true">🛡️</span>Seguridad y trámites<span class="flecha">▾</span></summary><div class="cuerpo">
-<div class="servicio"><h3>3. Evitar estafas</h3><p>Aprenderá a reconocer mensajes y llamadas falsas, proteger sus contraseñas y no compartir nunca sus datos ni sus códigos.</p></div>
-<div class="servicio"><h3>4. Trámites y citas sin salir de casa</h3><p>Le ayudaré con su cita médica, su certificado digital, su Cl@ve y sus gestiones con la Administración, paso a paso y con usted delante.</p></div>
-<div class="servicio"><h3>5. Banco y compras con seguridad</h3><p>Le enseñaré a consultar su banco y a comprar por internet con seguridad, sin compartir nunca sus claves con nadie.</p></div>
+<details class="grupo"><summary><span class="ico i2" aria-hidden="true">🏥</span>Salud, dinero y trámites<span class="flecha">▾</span></summary><div class="cuerpo">
+<div class="servicio"><h3>4. Cita médica y salud</h3><p>Pedir cita, ver resultados y usar su tarjeta sanitaria.</p></div>
+<div class="servicio"><h3>5. Banca y compras seguras</h3><p>Consultar su banco y comprar por internet sin riesgos.</p></div>
+<div class="servicio"><h3>6. Trámites y Administración</h3><p>Certificado digital, Cl@ve y gestiones oficiales.</p></div>
 </div></details>
-<details class="grupo"><summary><span class="ico i3" aria-hidden="true">📸</span>Fotos, ocio y aplicaciones<span class="flecha">▾</span></summary><div class="cuerpo">
-<div class="servicio"><h3>6. Fotos y recuerdos</h3><p>Aprenderá a hacer fotos y vídeos, guardarlos, ordenarlos y compartirlos con su familia sin perderlos.</p></div>
-<div class="servicio"><h3>7. Aplicaciones útiles y ocio</h3><p>Le instalaré y le enseñaré aplicaciones de transporte, mapas, tiempo, noticias, música y televisión, según lo que a usted le guste.</p></div>
+<details class="grupo"><summary><span class="ico i3" aria-hidden="true">💻</span>Ordenador e internet<span class="flecha">▾</span></summary><div class="cuerpo">
+<div class="servicio"><h3>7. Ordenador sin miedo</h3><p>Ratón, teclado, programas y archivos, desde cero.</p></div>
+<div class="servicio"><h3>8. Internet, correo y videollamadas</h3><p>Navegar, buscar, correo electrónico, Zoom y Meet.</p></div>
+<div class="servicio"><h3>9. Documentos y archivos</h3><p>Guardar, encontrar, imprimir y enviar documentos.</p></div>
 </div></details>
-<details class="grupo"><summary><span class="ico i4" aria-hidden="true">💻</span>Ordenador y organización<span class="flecha">▾</span></summary><div class="cuerpo">
-<div class="servicio"><h3>8. Ordenador sin miedo</h3><p>Aprenderá a usar el ratón y el teclado, abrir programas, guardar archivos y navegar por internet con confianza.</p></div>
-<div class="servicio"><h3>9. Contactos, calendario y recordatorios</h3><p>Le organizaré sus contactos y le enseñaré a poner alarmas y recordatorios para sus citas y sus medicamentos.</p></div>
+<details class="grupo"><summary><span class="ico i4" aria-hidden="true">🤖</span>Inteligencia artificial y seguridad<span class="flecha">▾</span></summary><div class="cuerpo">
+<div class="servicio"><h3>10. Inteligencia artificial a su servicio</h3><p>Le enseño a pedirle ayuda a la IA para cartas, resúmenes y dudas, y a no creerse todo lo que le diga.</p></div>
+<div class="servicio"><h3>11. Seguridad y estafas</h3><p>Reconocer mensajes falsos y proteger sus contraseñas.</p></div>
 </div></details>
-<details class="grupo"><summary><span class="ico i5" aria-hidden="true">🔧</span>Configuración y problemas<span class="flecha">▾</span></summary><div class="cuerpo">
-<div class="servicio"><h3>10. Configurar su aparato a su medida</h3><p>Le dejaré la letra más grande, el sonido a su gusto y la pantalla sencilla, para que todo le resulte fácil de ver y de tocar.</p></div>
-<div class="servicio"><h3>11. Resolver problemas frecuentes</h3><p>Le enseñaré qué hacer si su aparato va lento, se queda sin espacio o una aplicación deja de funcionar.</p></div>
-<div class="servicio"><h3>12. Actualizaciones y copias de seguridad</h3><p>Le actualizaré su aparato y le dejaré una copia de seguridad, para que sus fotos y sus contactos estén a salvo.</p></div>
+<details class="grupo"><summary><span class="ico i5" aria-hidden="true">🆘</span>Ayuda y acompañamiento<span class="flecha">▾</span></summary><div class="cuerpo">
+<div class="servicio"><h3>12. Ayuda y acompañamiento</h3><p>Le configuro su aparato, le resuelvo sus problemas y le dejo todo listo y explicado.</p></div>
 </div></details>
 </div></section>
 <section class="alt2"><div class="wrap rv"><h2>Cómo <em>trabajo</em></h2>
-<div class="card step"><div class="num">1</div><h3>Me llama y me cuenta qué necesita</h3><p>Usted me llama al 650 362 108 y me cuenta qué le gustaría aprender.</p></div>
-<div class="card step"><div class="num">2</div><h3>Voy a su domicilio en Madrid</h3><p>Acudo a su casa el día y a la hora que usted elija.</p></div>
-<div class="card step"><div class="num">3</div><h3>Aprende practicando conmigo</h3><p>Le enseño con su propio aparato y le dejo una guía sencilla para practicar.</p></div>
+<div class="card step"><div class="num">1</div><h3>Usted me llama</h3><p>Me cuenta qué necesita y acordamos el día y la hora.</p></div>
+<div class="card step"><div class="num">2</div><h3>Voy a su domicilio</h3><p>Le enseño con su propio aparato, practicando usted mismo.</p></div>
+<div class="card step"><div class="num">3</div><h3>Usted practica con mi guía</h3><p>Le dejo una guía sencilla y repasamos en la siguiente clase.</p></div>
 </div></section>
+<section><div class="wrap rv"><h2>Su aprendizaje en <em>10 pasos</em></h2>
+<div class="card"><ol class="pasos"><li>Conocer su aparato sin miedo</li><li>Llamadas y contactos</li><li>WhatsApp con su familia</li><li>Fotos y vídeos</li><li>Internet y correo</li><li>Cita médica</li><li>Banco y compras seguras</li><li>Trámites oficiales</li><li>Seguridad y estafas</li><li>Confianza para seguir solo</li></ol></div></div></section>
+<section class="alt"><div class="wrap rv"><h2>Qué <em>conseguirá</em></h2>
+<div class="card"><p>📞 Hablar con su familia cuando usted quiera.</p><p>🏥 Pedir su cita médica sin salir de casa.</p><p>🛡️ Reconocer una estafa antes de caer en ella.</p><p>💪 Sentirse seguro con su móvil y su ordenador.</p></div></div></section>
 <section><div class="wrap rv"><h2>Precios <em>claros</em></h2>
 <p class="lead">Cada clase dura una hora, en su domicilio en Madrid.</p>
-<div class="card pack"><h3>1 clase</h3><span class="precio">35 €</span><p>Ideal para resolver una duda concreta.</p></div>
-<div class="card pack destacado"><span class="badge">⭐ Recomendado</span><h3>4 clases</h3><span class="precio">120 €</span><p>30 € por clase. Es la opción que más eligen mis alumnos.</p></div>
-<div class="card pack"><h3>8 clases</h3><span class="precio">200 €</span><p>25 € por clase, para aprender con calma y a fondo.</p></div>
-<div class="card pack"><h3>Acompañamiento mensual</h3><span class="precio">60 €/mes</span><p>Una visita al mes y sus dudas por teléfono entre visita y visita.</p></div>
-<p>El desplazamiento dentro de Madrid está incluido.</p>
+<div class="card pack"><h3>Clase suelta · 1 hora</h3><span class="precio">30 €</span><p>Ideal para resolver una duda concreta.</p></div>
+<div class="card pack destacado"><span class="badge">⭐ Recomendado</span><h3>Pack de 4 clases</h3><span class="precio">110 €</span><p>27,50 € por clase.</p></div>
+<div class="card pack"><h3>Pack de 8 clases</h3><span class="precio">200 €</span><p>25 € por clase.</p></div>
+<div class="card pack"><h3>Acompañamiento mensual</h3><span class="precio">50 €/mes</span><p>Una visita al mes y sus consultas por teléfono.</p></div>
+<p>Desplazamiento incluido en Madrid capital. Fuera de Madrid capital, pregúnteme al llamarme.</p>
 </div></section>
 <section class="alt"><div class="wrap rv"><h2>Su seguridad, <em>primero</em></h2>
 <div class="card alerta"><p>Yo nunca le pediré sus contraseñas ni sus códigos.</p>
@@ -118,7 +123,7 @@ footer{color:#334155;font-size:16px;padding:26px 16px 10px;max-width:680px;margi
 <section><div class="wrap rv"><h2>Preguntas <em>frecuentes</em></h2>
 <details class="faq"><summary>¿Necesito saber algo antes de empezar?</summary><p>No. Empiezo desde cero con usted, a su ritmo y sin tecnicismos.</p></details>
 <details class="faq"><summary>¿Qué ocurre en la primera visita?</summary><p>Le visito en su domicilio, escucho lo que necesita y le propongo un plan sencillo, sin compromiso.</p></details>
-<details class="faq"><summary>¿Dónde doy las clases?</summary><p>En su domicilio en Madrid, con su propio móvil, tableta u ordenador.</p></details>
+<details class="faq"><summary>¿Dónde doy las clases?</summary><p>En su domicilio en Madrid capital, con su propio móvil, tableta u ordenador.</p></details>
 <details class="faq"><summary>¿Puedo cambiar el día de una clase?</summary><p>Sí. Usted me llama y buscamos otro día que le venga bien.</p></details>
 <details class="faq"><summary>¿Qué pasa si se me olvida lo aprendido?</summary><p>Le dejo una guía sencilla y repasamos lo que usted necesite en la siguiente clase.</p></details>
 </div></section>
@@ -134,13 +139,11 @@ footer{color:#334155;font-size:16px;padding:26px 16px 10px;max-width:680px;margi
 <script>
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-var btn=document.getElementById('audioBtn');
-btn.addEventListener('click',function(){
+document.querySelectorAll('[data-audio]').forEach(function(btn){btn.addEventListener('click',function(){
  if(!('speechSynthesis' in window)){btn.textContent='Su aparato no puede reproducir el audio';return}
  if(speechSynthesis.speaking){speechSynthesis.cancel();btn.textContent='▶ Escuchar el audio';return}
- var u=new SpeechSynthesisUtterance('Hola, soy Luis Eduardo Chaparro. Voy a su domicilio en Madrid y le enseño a usar su móvil, su tableta y su ordenador sin miedo, a su ritmo y con paciencia. Llámeme al 650 362 108.');
- u.lang='es-ES';u.rate=.95;
- u.onend=function(){btn.textContent='▶ Escuchar el audio'};
+ var u=new SpeechSynthesisUtterance(btn.getAttribute('data-audio'));
+ u.lang='es-ES';u.rate=.95;u.onend=function(){btn.textContent='▶ Escuchar el audio'};
  btn.textContent='⏸ Detener el audio';speechSynthesis.speak(u);
-});
+})});
 </script></body></html>
