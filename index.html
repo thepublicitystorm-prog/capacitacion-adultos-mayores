@@ -32,7 +32,7 @@ h2{font-size:23px;font-weight:900;margin:26px 4px 12px}h2 em{color:#c2185b;font-
 .small{display:block;text-align:center;margin:20px auto 0;width:fit-content;background:#fff;border:1.5px solid #12245e;color:#12245e;font-weight:800;font-size:14px;padding:9px 18px;border-radius:999px}
 footer{text-align:center;font-size:14px;font-weight:700;color:#47539a;padding:6px 16px 30px}
 .wa-float{position:fixed;right:14px;bottom:14px;background:#16a34a;color:#fff;font-weight:900;padding:13px 19px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.28);z-index:9}
-</style></head><body>
+.wa,.navpill,.note,.chips{display:none!important}.price-row{justify-content:center}.price{font-size:17px;font-weight:800;color:#47539a}.price small{font-size:13px}.big{font-size:17px!important;font-weight:800;color:#47539a;margin:0 0 8px}h1,h2,.sub,.cta p,.mini,.step{text-align:center}.cta p{margin:0}.cta p span{display:block;white-space:nowrap;font-size:clamp(15px,4.6vw,22px);line-height:1.45}.mini p,.step p{text-wrap:balance}.audio-btn{display:block;margin:12px auto 0;background:#fff;border:1.5px solid #102a5c;color:#102a5c;border-radius:999px;padding:7px 14px;font:700 13px system-ui;cursor:pointer}.small{font-size:13px;padding:8px 14px}footer{font-size:12px}</style></head><body>
 <div class="rainbow"></div>
 <nav><div class="in"><div class="logo">LECH<span>.</span></div><a class="navpill" href="https://wa.me/34650362108?text=Hola%20Eduardo%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20para%20personas%20mayores%20en%20Madrid.">📍 A domicilio · Madrid</a></div></nav>
 <main>
@@ -68,14 +68,14 @@ footer{text-align:center;font-size:14px;font-weight:700;color:#47539a;padding:6p
 
 <section class="card cta" style="margin-top:22px">
 <div class="big">22 €/hora</div>
-<p>Primera clase sin compromiso · En tu domicilio en Madrid</p>
+<p><span>Primera clase sin compromiso</span><span>En tu domicilio en Madrid</span></p>
 <a class="wa" href="https://wa.me/34650362108?text=Hola%20Eduardo%2C%20quiero%20reservar%20mi%20primera%20clase%20para%20personas%20mayores.">💬 Reservar: 650 36 21 08</a>
 </section>
 
 <a class="small" href="https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/">Ver mi perfil profesional completo</a>
 </main>
-<footer>Luis Eduardo Chaparro Ch · LECH Diseño Gráfico y Publicidad<br>Madrid · 22 €/hora · WhatsApp 650 36 21 08</footer>
+<footer>Luis Eduardo Chaparro Ch · LECH Diseño Gráfico y Publicidad<br>Madrid 650 36 21 08</footer>
 <a class="wa-float" href="https://wa.me/34650362108?text=Hola%20Eduardo%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20para%20personas%20mayores.">💬 WhatsApp</a>
 <script>
 fetch('https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/assets/asset-27.b64').then(r=>r.text()).then(b=>{b=b.trim();var bin=atob(b),arr=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);document.getElementById('foto').src=URL.createObjectURL(new Blob([arr],{type:'image/jpeg'}));}).catch(function(){});
-</script></body></html>
+</script><script>function botonAudio(destino,texto,despues){var b=document.createElement('button');b.type='button';b.className='audio-btn';b.textContent='🔊 Escuchar';b.setAttribute('aria-label','Escuchar este texto');b.onclick=function(){if(!('speechSynthesis' in window))return;if(speechSynthesis.speaking){speechSynthesis.cancel();b.textContent='🔊 Escuchar';return}var u=new SpeechSynthesisUtterance(typeof texto==='function'?texto():texto);u.lang='es-ES';u.rate=.92;var v=speechSynthesis.getVoices().find(function(x){return x.lang&&x.lang.toLowerCase().indexOf('es')===0});if(v)u.voice=v;u.onend=u.onerror=function(){b.textContent='🔊 Escuchar'};b.textContent='⏹ Detener';speechSynthesis.speak(u)};if(despues)destino.after(b);else destino.appendChild(b)}var cabecera=document.querySelector('.head');if(cabecera)botonAudio(cabecera,'Capacitación Tecnológica para Personas Mayores. Acompañamiento digital a domicilio. Aprende paso a paso, sin prisa y sin miedo. Primera clase sin compromiso. En tu domicilio en Madrid. Veintidós euros por hora.');document.querySelectorAll('h2').forEach(function(h){botonAudio(h,h.innerText,true)});document.querySelectorAll('.mini,.step,.cta').forEach(function(el){botonAudio(el,function(){return el.innerText.replace(/🔊 Escuchar|⏹ Detener/g,'').trim()})});if('speechSynthesis' in window)speechSynthesis.getVoices();</script></body></html>
