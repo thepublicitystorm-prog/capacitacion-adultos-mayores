@@ -48,7 +48,7 @@ details.faq summary{list-style:none;display:flex;justify-content:space-between;a
 <span class="tag">📍 En el lugar de confianza que usted elija en Madrid</span>
 <h1>Use su móvil y su ordenador <em>sin miedo</em>, a su ritmo y con paciencia.</h1>
 <p class="lead">Clases presenciales 1 a 1 para adultos mayores, en el lugar de confianza que usted elija en Madrid. Yo le enseño a usted, paso a paso, hasta que lo haga solo.</p>
-<img class="fotoServicio" src="asset-27.jpg" alt="Luis Eduardo Chaparro enseñando a usar el móvil a una adulta mayor" width="560" height="560">
+<img id="fotoServicio" class="fotoServicio" alt="Luis Eduardo Chaparro enseñando a usar el móvil a una adulta mayor" width="560" height="560">
 <p><button class="audio" id="btnAudio" type="button">🔊 Escuchar la presentación</button></p>
 <p class="sub">Sin tecnicismos. Sin prisa. Con letra grande y todo anotado para usted.</p>
 </section>
@@ -128,8 +128,18 @@ details.faq summary{list-style:none;display:flex;justify-content:space-between;a
 <p class="lead">Llámeme o escríbame. Le atiendo yo personalmente y elegimos juntos el lugar de confianza que usted prefiera en Madrid.</p>
 </section>
 </main>
-<audio id="audioPresentacion" preload="none" src="asset-29.mp3"></audio>
-<script>var b=document.getElementById('btnAudio'),a=document.getElementById('audioPresentacion');b.addEventListener('click',function(){if(a.paused){a.play();b.textContent='⏸ Detener la presentación';}else{a.pause();b.textContent='🔊 Escuchar la presentación';}});a.addEventListener('ended',function(){b.textContent='🔊 Escuchar la presentación';});</script>
+<audio id="audioPresentacion" preload="none"></audio>
+<script>
+var ASSETS='https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/assets/';
+function cargarAsset(nombre,tipo,cb){fetch(ASSETS+nombre+'.b64').then(function(r){return r.text();}).then(function(t){cb('data:'+tipo+';base64,'+t.trim());}).catch(function(){});}
+cargarAsset('asset-27','image/jpeg',function(src){document.getElementById('fotoServicio').src=src;});
+var b=document.getElementById('btnAudio'),a=document.getElementById('audioPresentacion'),cargado=false,cargando=false;
+b.addEventListener('click',function(){
+ if(!cargado){if(cargando)return;cargando=true;b.textContent='⏳ Cargando la presentación…';cargarAsset('asset-29','audio/mpeg',function(src){a.src=src;cargado=true;cargando=false;a.play();b.textContent='⏸ Detener la presentación';});return;}
+ if(a.paused){a.play();b.textContent='⏸ Detener la presentación';}else{a.pause();b.textContent='🔊 Escuchar la presentación';}
+});
+a.addEventListener('ended',function(){b.textContent='🔊 Escuchar la presentación';});
+</script>
 <footer><p><strong>Luis Eduardo Chaparro Ch</strong></p><p>Capacitación digital para adultos mayores en el lugar de confianza que usted elija en Madrid.</p><p><a href="https://thepublicitystorm-prog.github.io/perfil-luis-chaparro/">Mi perfil profesional</a></p></footer>
 <a class="wa-float" href="https://wa.me/34650362108?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20de%20m%C3%B3vil%20y%20ordenador%20en%20Madrid." aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.3-2.9-1.3-4.5 0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5-3.9 8.3-8.7 8.3zm4.7-6.3c-.3-.1-1.5-.8-1.8-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.2.2-.3.2-.6.1-2.5-1.2-4.1-2.2-5.7-5-.4-.8.4-.7 1.2-2.4.1-.2 0-.4 0-.6l-.8-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.1-.2 3.9 1.1 2.3 2.4 3.7 4.1 4.9 1.9 1.3 2.7 1.7 3.6 1.9.6.2 1.1.1 1.5-.1.5-.2 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg></a>
 </body></html>
