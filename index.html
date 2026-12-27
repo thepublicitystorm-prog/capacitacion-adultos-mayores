@@ -79,7 +79,7 @@ footer{border-top:1px solid #e3ded2;margin-top:42px;padding:26px 0 8px;color:#5b
 </main>
 <a class="whatsapp" href="https://wa.me/34681196708?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases" aria-label="Escribir por WhatsApp" title="WhatsApp">✆</a>
 <script>
-const repo='https://raw.githubusercontent.com/thepublicitystorm-prog/portafolio-eduardo-chaparro/main/';
+const repo='https://raw.githubusercontent.com/thepublicitystorm-prog/portafolio-eduardo-chaparro/main/assets/';
 fetch(repo+'asset-27.b64').then(r=>r.text()).then(t=>{const src='data:image/jpeg;base64,'+t.trim();document.getElementById('fotoLuis').src=src;document.getElementById('fotoMini').src=src}).catch(()=>{});
 const burger=document.getElementById('burger'),menu=document.getElementById('menu');
 burger.addEventListener('click',()=>{const abierto=menu.classList.toggle('abierto');burger.setAttribute('aria-expanded',abierto);burger.textContent=abierto?'×':'☰'});
