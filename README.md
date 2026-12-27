@@ -2,7 +2,7 @@
 
 Clases presenciales uno a uno en su domicilio en Madrid. A su ritmo, con paciencia y sin tecnicismos.
 
-- **Teléfono y WhatsApp:** 650362108
+- **Teléfono y WhatsApp:** 681196708
 - **Perfil profesional:** https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/
 
 ## Estructura de la página (10 partes)
@@ -10,7 +10,7 @@ Clases presenciales uno a uno en su domicilio en Madrid. A su ritmo, con pacienc
 1. Portada
 2. Quiénes somos
 3. ¿Le ha pasado?
-4. Servicios: 12 necesidades en 5 botones desplegables
+4. Servicios: 13 servicios en 5 botones desplegables
 5. Precios
 6. Cómo funciona
 7. Seguridad: nunca pedimos claves ni operamos su banco
