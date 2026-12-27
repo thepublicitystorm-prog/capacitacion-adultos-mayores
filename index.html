@@ -43,7 +43,7 @@ h1{font-size:min(36px,6.8vw)}h1 span{display:block}.banner{overflow:hidden;backg
 <nav id="menu"><a href="#inicio">Inicio</a><a href="#quien-soy">Quién soy</a><a href="#servicios">13 servicios</a><a href="#precios">Precios y bono de clases</a><a href="#como-funciona">Cómo funciona</a><a href="#preguntas">Preguntas frecuentes</a><a href="https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/">Mi perfil profesional</a><a href="#contacto">Contacto · 681 196 708</a></nav></header>
 <main><div class="banner" aria-label="Clases presenciales en Madrid, a su ritmo y sin tecnicismos"><span class="banner-track">Clases presenciales&nbsp;&nbsp;·&nbsp;&nbsp;En Madrid&nbsp;&nbsp;·&nbsp;&nbsp;A su ritmo&nbsp;&nbsp;·&nbsp;&nbsp;Sin tecnicismos&nbsp;&nbsp;·&nbsp;&nbsp;Clases presenciales&nbsp;&nbsp;·&nbsp;&nbsp;En Madrid&nbsp;&nbsp;·&nbsp;&nbsp;A su ritmo&nbsp;&nbsp;·&nbsp;&nbsp;Sin tecnicismos&nbsp;&nbsp;·</span></div>
 <section id="inicio"><span class="tag">📍 Clases presenciales · En el lugar de confianza que usted elija en Madrid</span>
-<h1><span>Use su móvil</span><span>y su ordenador <em>sin miedo</em>,</span><span>a su ritmo y con paciencia.</span></h1>
+<h1><span>Aprenda a Usar</span><span>su Móvil y su Ordenador</span><span><em>Sin Miedo</em></span></h1>
 <p class="sub">Capacitación digital para adultos mayores. Yo le enseño paso a paso, hasta que lo haga solo.</p>
 <figure><img id="fotoLuis" alt="Luis Eduardo Chaparro Ch enseñando a usar el móvil a una pareja de adultos mayores" width="800" height="600"><figcaption><strong>Luis Eduardo Chaparro Ch, su profesor</strong><span>Yo voy al lugar de confianza que usted elija en Madrid.</span></figcaption></figure>
 <button class="btn btn-light" id="escuchar" type="button">🔊 Escuchar la presentación</button>
@@ -92,7 +92,7 @@ h1{font-size:min(36px,6.8vw)}h1 span{display:block}.banner{overflow:hidden;backg
 <a class="btn btn-wa" href="https://wa.me/34681196708">💬 Escribir por WhatsApp</a>
 <a class="btn btn-light" href="tel:+34681196708">Llamar ahora</a></div></section>
 </main>
-<footer><strong class="linea">Luis Eduardo Chaparro Ch</strong><span class="linea">Capacitación digital para adultos mayores · Madrid</span><span class="linea"><a href="https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/">Mi perfil profesional</a> · <a href="tel:+34681196708">681 196 708</a></span></footer>
+<footer><strong class="linea"><a href="https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/">LECH Diseño Gráfico y Publicidad</a></strong><span class="linea">Luis Eduardo Chaparro Ch</span><span class="linea">Estratega Digital</span></footer>
 <a class="wa-float" href="https://wa.me/34681196708" aria-label="Escribir por WhatsApp al 681 196 708">💬 WhatsApp</a>
 <script>
 fetch('https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/assets/asset-27.b64').then(function(r){return r.text();}).then(function(t){document.getElementById('fotoLuis').src='data:image/jpeg;base64,'+t.trim();}).catch(function(){});
@@ -101,6 +101,6 @@ b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttr
 m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.textContent='☰';b.setAttribute('aria-expanded','false');}});
 document.querySelectorAll('.arrow').forEach(function(a){a.addEventListener('click',function(){var c=document.getElementById(a.dataset.car);c.scrollBy({left:a.dataset.dir*c.clientWidth*0.82,behavior:'smooth'});});});
 document.getElementById('escuchar').addEventListener('click',function(){
-var t='Hola, soy Luis Eduardo Chaparro Ch. Enseño a adultos mayores a usar su móvil y su ordenador sin miedo, a su ritmo y con paciencia, en el lugar de confianza que usted elija en Madrid. Tengo 13 servicios en 5 grupos: hablar con su familia, seguridad y trámites, salud, dinero y ocio, fotos, ocio y ordenador, y novedades y ayuda puntual. Primera clase de 90 minutos, 30 euros. Bono de 4 clases, 110 euros. Bono de 8 clases, 200 euros. Acompañamiento mensual, 35 euros al mes. Llámeme o escríbame por WhatsApp al 681 196 708.';
-var u=new SpeechSynthesisUtterance(t);u.lang='es-ES';u.rate=0.95;speechSynthesis.cancel();speechSynthesis.speak(u);});
+
+var b=this;if(window._audioReal){if(window._audioReal.paused){window._audioReal.play();b.textContent='⏸ Pausar presentación';}else{window._audioReal.pause();b.textContent='🔊 Escuchar presentación';}return;}b.textContent='⏳ Cargando audio…';fetch('https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/assets/asset-29.b64').then(function(r){return r.text();}).then(function(s){s=s.trim();var src=s.indexOf('data:')===0?s:'data:audio/mpeg;base64,'+s;window._audioReal=new Audio(src);window._audioReal.addEventListener('ended',function(){b.textContent='🔊 Escuchar presentación';});window._audioReal.play();b.textContent='⏸ Pausar presentación';}).catch(function(){b.textContent='🔊 Escuchar presentación';});});
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#burger,summary,.arrow,.wa-float,#escuchar')&&navigator.vibrate)navigator.vibrate(15);}); </script></body></html>
