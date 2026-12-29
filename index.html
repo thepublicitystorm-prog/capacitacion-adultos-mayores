@@ -35,19 +35,12 @@ section{padding:38px 0 4px;scroll-margin-top:84px}.cab{display:flex;align-items:
 .whatsapp{position:fixed;right:18px;bottom:18px;z-index:40;width:60px;height:60px;border-radius:50%;background:#22c15e;color:#fff;display:grid;place-items:center;text-decoration:none;box-shadow:0 10px 26px rgba(20,32,26,.28);font-size:30px;line-height:1}
 .whatsapp:focus-visible,#burger:focus-visible,#escuchar:focus-visible,.flecha:focus-visible{outline:3px solid #f2b544;outline-offset:3px}
 @media(min-width:640px){.tarjeta{flex-basis:46%}}
-.autonomia{margin-top:30px}.autonomia .destacado{background:#14532d;color:#fff;border-radius:24px;padding:24px 22px;margin-top:18px}
-.autonomia .destacado h3{font-family:Georgia,serif;font-size:27px;line-height:1.15;margin:0 0 10px}.autonomia .destacado p{margin:0;color:#e8f3e8;font-size:17px}
-.plataformas{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.plataformas span{background:#f2b544;color:#14201a;font-weight:850;border-radius:999px;padding:8px 14px;font-size:16px}
-.modulos{display:grid;gap:12px;margin-top:16px}.modulo{background:#fff;border:1px solid #e3ded2;border-radius:20px;padding:18px 20px}.modulo.resaltado{border:2px solid #14532d}
-.modulo h3{margin:0 0 6px;font-size:21px;color:#14532d}.modulo p{margin:0;color:#43534a;font-size:16px}
-.contactos{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.contactos a{background:#22c15e;color:#fff;font-weight:850;text-decoration:none;border-radius:999px;padding:12px 18px;font-size:18px}
-@media(min-width:640px){.modulos{grid-template-columns:1fr 1fr}}
 
 </style></head><body>
 <header><div class="bar">
 <a class="marca" href="#inicio" aria-label="Luis Eduardo Chaparro Ch, inicio"><img id="fotoMini" alt=""><span><b>Luis Eduardo Chaparro Ch</b><small>Capacitación Digital en Madrid</small></span></a>
 <button id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button></div>
-<nav id="menu" aria-label="Secciones"><a href="#autonomia-digital">Autonomía digital</a><a href="#servicios">Servicios</a><a href="#precios">Precios</a><a href="#faq">Preguntas</a></nav></header>
+<nav id="menu" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#precios">Precios</a><a href="#faq">Preguntas</a></nav></header>
 <div class="banner"><div class="rodando"><span>Aprenda lo que necesita, en el lugar que usted elija y con una hoja de pasos para repasar.</span><span aria-hidden="true">Aprenda lo que necesita, en el lugar que usted elija y con una hoja de pasos para repasar.</span></div></div>
 <main id="inicio">
 <div class="hero"> 
@@ -57,17 +50,6 @@ section{padding:38px 0 4px;scroll-margin-top:84px}.cab{display:flex;align-items:
 <div class="audio"><button id="escuchar" type="button">▶ Escuchar presentación</button><span>Audio breve, solo si usted quiere.</span></div>
  </div>
 
-<section id="autonomia-digital" class="autonomia"><p class="kicker">Tecnología sin complicaciones</p><h2>Aprenda a dominar su mundo digital</h2><p class="nota">Formación personalizada para adultos. Aprenda, practique y gane autonomía, comodidad y soluciones tecnológicas para el día a día.</p>
-<div class="destacado"><h3>Cl@ve · Carpeta Ciudadana · Madrid Móvil · Tarjeta Sanitaria Virtual</h3><div class="plataformas"><span>Cl@ve</span><span>Carpeta Ciudadana</span><span>Madrid Móvil</span><span>Tarjeta Sanitaria Virtual</span></div><p>Aprenda a manejarlas para <strong>ganar tiempo y no depender de absolutamente nadie</strong>. Con recordatorios y citas del Ayuntamiento para que no se le olvide nada.</p></div>
-<div class="modulos">
-<article class="modulo"><h3>1. Organización y gestión personal</h3><p>Recordatorios, alarmas, citas, eventos, calendarios, WhatsApp y videollamadas.</p></article>
-<article class="modulo resaltado"><h3>2. Trámites y gestiones digitales</h3><p>Citas médicas, administración, certificados y plataformas oficiales: Cl@ve, Carpeta Ciudadana, Madrid Móvil y Tarjeta Sanitaria Virtual.</p></article>
-<article class="modulo"><h3>3. Limpieza y optimización del móvil</h3><p>Liberar espacio, configurar, organizar aplicaciones, fotos y archivos, con seguridad y prevención de estafas.</p></article>
-<article class="modulo"><h3>4. Inteligencia artificial y nuevas tecnologías</h3><p>ChatGPT y otras herramientas de IA para consultar información, resolver dudas y tareas cotidianas.</p></article>
-</div>
-<p class="nota"><strong>Aprenda a su ritmo. La tecnología está para ayudarle.</strong></p>
-<div class="contactos"><a href="https://wa.me/34650362108?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases">WhatsApp 650 362 108</a><a href="https://wa.me/34610735953?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases">WhatsApp 610 73 59 53</a></div>
-</section>
 <section id="servicios"><div class="cab"><div><h2>Servicios</h2><p class="nota">Deslice y elija un tema.</p></div><div class="flechas"><button class="flecha" data-mueve="serviciosCarrusel" data-dir="-1" aria-label="Servicios anteriores">‹</button><button class="flecha" data-mueve="serviciosCarrusel" data-dir="1" aria-label="Servicios siguientes">›</button></div></div>
 <div class="carrusel" id="serviciosCarrusel">
 <article class="tarjeta"><div class="ico">👨‍👩‍👧</div><h3>Familia y videollamadas</h3><p>Ver y hablar con los suyos, sin depender de nadie.</p></article>
@@ -79,7 +61,7 @@ section{padding:38px 0 4px;scroll-margin-top:84px}.cab{display:flex;align-items:
 <article class="tarjeta"><div class="ico">📷</div><h3>Fotos y recuerdos</h3><p>Guardar, ordenar y compartir sus fotos.</p></article>
 <article class="tarjeta"><div class="ico">💻</div><h3>Ordenador e internet</h3><p>Correo, documentos y trámites en línea.</p></article>
 <article class="tarjeta"><div class="ico">🤖</div><h3>Inteligencia artificial</h3><p>Usarla de forma sencilla y segura.</p></article>
-<article class="tarjeta"><div class="ico">🪪</div><h3>Trámites y Cl@ve</h3><p>Certificado digital y gestiones oficiales, paso a paso.</p></article>  <article class="tarjeta"><div class="ico">🛒</div><h3>Dinero y compras seguras</h3><p>Comprar y pagar en línea sin riesgos.</p></article> <article class="tarjeta"><div class="ico">🗓️</div><h3>Citas y calendario</h3><p>Avisos y recordatorios para no olvidar nada.</p></article> <article class="tarjeta"><div class="ico">🧩</div><h3>Ayuda puntual</h3><p>Un problema concreto, resuelto con usted.</p></article>
+<article class="tarjeta"><div class="ico">🪪</div><h3>Trámites y Cl@ve</h3><p>Cl@ve, Carpeta Ciudadana, Madrid Móvil y Tarjeta Sanitaria Virtual, paso a paso, para ganar tiempo y no depender de nadie. Con recordatorios del Ayuntamiento para que no se le olvide nada.</p></article>  <article class="tarjeta"><div class="ico">🛒</div><h3>Dinero y compras seguras</h3><p>Comprar y pagar en línea sin riesgos.</p></article> <article class="tarjeta"><div class="ico">🗓️</div><h3>Citas y calendario</h3><p>Avisos y recordatorios para no olvidar nada.</p></article> <article class="tarjeta"><div class="ico">🧩</div><h3>Ayuda puntual</h3><p>Un problema concreto, resuelto con usted.</p></article>
 </div></section>
 <section id="precios"><div class="cab"><div><h2>Precios</h2><p class="nota">Claros, sin permanencia.</p></div><div class="flechas"><button class="flecha" data-mueve="preciosCarrusel" data-dir="-1" aria-label="Precios anteriores">‹</button><button class="flecha" data-mueve="preciosCarrusel" data-dir="1" aria-label="Precios siguientes">›</button></div></div>
 <div class="carrusel" id="preciosCarrusel">
