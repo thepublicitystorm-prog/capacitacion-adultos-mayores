@@ -2,6 +2,8 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Capacitación digital para adultos mayores en Madrid — Luis Eduardo Chaparro Ch</title>
 <meta name="description" content="Clases presenciales y tranquilas de móvil y ordenador para adultos mayores en Madrid. Lo que aprenderás, inversión y preguntas frecuentes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f7f5ef;color:#14201a;font-size:18px;line-height:1.5}
 a{color:#14532d}main{max-width:720px;margin:0 auto;padding:0 18px 110px}
@@ -44,6 +46,56 @@ section{padding:38px 0 4px;scroll-margin-top:84px}.cab{display:flex;align-items:
 .whatsapp:focus-visible,#burger:focus-visible,#escuchar:focus-visible,.flecha:focus-visible{outline:3px solid #f2b544;outline-offset:3px}
 @media(min-width:640px){.tarjeta{flex-basis:46%}}
 
+
+h1 .azul{color:#1d6fb8}
+.intro-sub{margin:0;color:#43534a;font-size:20px;font-weight:600}
+.lista-tarjetas{display:grid;gap:14px;margin-top:18px}
+details.tema{border:1.5px solid var(--borde);background:linear-gradient(160deg,#fff 45%,var(--fondo));border-radius:22px;box-shadow:0 8px 22px rgba(20,50,35,.08);overflow:hidden}
+details.tema summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:18px}
+details.tema summary::-webkit-details-marker{display:none}
+details.tema .ico{background:var(--icono);flex:none}
+details.tema h3{font-size:23px;line-height:1.2;margin:0;flex:1}
+details.tema .visible{margin:4px 0 0;color:#43534a;font-size:16px;font-weight:600}
+details.tema .flecha-abrir{font-size:26px;color:var(--borde);transition:transform .35s ease;flex:none}
+details.tema[open ] .flecha-abrir{transform:rotate(180deg)}
+details.tema .dentro{padding:0 20px 20px 96px;color:#26362c;font-size:18px}
+details.tema .dentro p{margin:0}
+details.tema .aprendera{font-weight:800;color:var(--borde)}
+details.destacada-tema{border-width:2.5px}
+.recuadros{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.recuadro{background:#fff;border:2px solid #c98a12;border-radius:18px;padding:16px}
+.recuadro b{font-size:20px;display:block}
+.tipo{display:inline-block;background:#fdf3df;border:1px solid #c98a12;color:#7a5205;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800;margin-top:8px}
+.tramites{margin:0;padding-left:20px;display:grid;gap:10px}
+.tramites .tipo{margin:0 0 0 8px;vertical-align:middle}
+.no-oficial{margin-top:16px;font-weight:700;color:#5b6b60}
+@media(max-width:560px){details.tema .dentro{padding-left:20px}.recuadros{grid-template-columns:1fr}details.tema summary{padding:16px}}
+
+/* --- Ajuste 2026-12-30: tipografía atractiva y móvil perfecto --- */
+html,body{overflow-x:hidden;max-width:100%}
+body{font-family:'Nunito Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:19px;line-height:1.55;-webkit-text-size-adjust:100%}
+main{padding:0 16px 110px}
+h1,h2,.letra,.precio{font-family:'Fraunces',Georgia,serif}
+h1{font-size:clamp(30px,9.4vw,52px);line-height:1.08;letter-spacing:.01em;font-weight:900;color:#10241a;margin:16px 0 12px}
+h1 span{white-space:normal}
+h1 em.azul{color:#1d6fb8}
+.intro-sub{font-size:clamp(20px,5.6vw,24px);font-weight:700;color:#2f4638;line-height:1.35}
+h2{font-size:clamp(30px,8vw,38px);font-weight:900;color:#10241a}
+.nota{font-size:17px}
+.marca b{font-family:'Fraunces',Georgia,serif;font-size:17px}
+details.tema summary{min-height:84px;padding:16px}
+details.tema h3{font-family:'Fraunces',Georgia,serif;font-size:24px;font-weight:700}
+details.tema .visible{font-size:17px}
+details.tema .dentro{font-size:19px;line-height:1.55}
+details.tema .ico{width:60px;height:60px;font-size:34px;border-radius:18px}
+.tarjeta h3{font-family:'Fraunces',Georgia,serif;font-size:24px}
+.tarjeta p{font-size:18px}
+.faq summary{font-size:19px;padding:4px 0}
+.faq p{font-size:17px}
+#escuchar,.boton-wa{padding:12px 20px;font-size:16px}
+#menu a{padding:12px 18px}
+img{max-width:100%}
+@media(max-width:400px){main{padding:0 14px 110px}.bar{padding:10px 14px}details.tema summary{gap:12px;padding:14px}details.tema .ico{width:54px;height:54px;font-size:30px}details.tema h3{font-size:22px}}
 </style></head><body>
 <header><div class="bar">
 <a class="marca" href="#inicio" aria-label="Luis Eduardo Chaparro Ch, inicio"><img id="fotoMini" alt=""><span><b>Luis Eduardo Chaparro Ch</b><small>Capacitación Digital en Madrid</small></span></a>
@@ -52,28 +104,46 @@ section{padding:38px 0 4px;scroll-margin-top:84px}.cab{display:flex;align-items:
 <div class="banner"><div class="rodando"><span>Aprenda lo que necesita, en el lugar que usted elija y con una hoja de pasos para repasar.</span><span aria-hidden="true">Aprenda lo que necesita, en el lugar que usted elija y con una hoja de pasos para repasar.</span></div></div>
 <main id="inicio">
 <div class="hero"> 
-<h1><span>Aprenda a Usar</span><span>su Móvil y su Ordenador</span><span><em>Sin Miedo</em></span></h1>
+<h1><span>CLASES DE TECNOLOGÍA</span><span>PARA <em class="azul">ADULTOS MAYORES</em></span></h1>
+<p class="intro-sub">Aprenda a manejar su móvil, tablet u ordenador.</p>
  
 <figure><img id="fotoLuis" alt="Luis Eduardo Chaparro Ch, su profesor de capacitación digital"> </figure>
 <div class="audio"><button id="escuchar" type="button">▶ Escuchar presentación</button><span>Audio breve, solo si usted quiere.</span></div>
  </div>
 
-<section id="servicios"><div class="cab"><div><h2>Lo que aprenderás</h2><p class="nota">Deslice y elija un tema.</p></div><div class="flechas"><button class="flecha" data-mueve="serviciosCarrusel" data-dir="-1" aria-label="Temas anteriores">‹</button><button class="flecha" data-mueve="serviciosCarrusel" data-dir="1" aria-label="Temas siguientes">›</button></div></div>
-<div class="carrusel" id="serviciosCarrusel">
-<article class="tarjeta"><div class="ico">👨‍👩‍👧</div><h3>Familia y videollamadas</h3><p>Ver y hablar con los suyos, sin depender de nadie.</p></article>
-<article class="tarjeta"><div class="ico">💬</div><h3>WhatsApp y mensajes</h3><p>Mensajes, audios, fotos y grupos, con calma.</p></article>
-<article class="tarjeta"><div class="ico">📱</div><h3>Empezar con su móvil</h3><p>Lo básico, ordenado y a su ritmo.</p></article>
-<article class="tarjeta"><div class="ico">🛡️</div><h3>Seguridad y estafas</h3><p>Reconocer engaños y proteger sus cuentas.</p></article>
-<article class="tarjeta"><div class="ico">🏥</div><h3>Salud y citas</h3><p>Cita médica, farmacia y avisos importantes.</p></article>
-<article class="tarjeta"><div class="ico">🧭</div><h3>Mapas y transporte</h3><p>Llegar a cualquier sitio sin perderse.</p></article>
-<article class="tarjeta"><div class="ico">📷</div><h3>Fotos y recuerdos</h3><p>Guardar, ordenar y compartir sus fotos.</p></article>
-<article class="tarjeta"><div class="ico">💻</div><h3>Ordenador e internet</h3><p>Correo, documentos y trámites en línea.</p></article>
-<article class="tarjeta"><div class="ico">🤖</div><h3>Inteligencia artificial</h3><p>Usarla de forma sencilla y segura.</p></article>
-<article class="tarjeta"><div class="ico">🪪</div><h3>Trámites y Cl@ve</h3><p>Cl@ve, Carpeta Ciudadana, Madrid Móvil y Tarjeta Sanitaria Virtual, paso a paso, para ganar tiempo y no depender de nadie. Con recordatorios del Ayuntamiento para que no se le olvide nada.</p></article>  <article class="tarjeta"><div class="ico">🛒</div><h3>Dinero y compras seguras</h3><p>Comprar y pagar en línea sin riesgos.</p></article> <article class="tarjeta"><div class="ico">🗓️</div><h3>Citas y calendario</h3><p>Avisos y recordatorios para no olvidar nada.</p></article> <article class="tarjeta"><div class="ico">🧩</div><h3>Ayuda puntual</h3><p>Un problema concreto, resuelto con usted.</p></article>
+<section id="servicios"><div class="cab"><div><h2>Lo que aprenderás</h2><p class="nota">Toque una tarjeta para abrirla.</p></div></div>
+<div class="lista-tarjetas">
+<details class="tema" style="--borde:#1d6fb8;--fondo:#e8f2fb;--icono:#aed4f5"><summary><div class="ico">📱</div><h3>Móvil desde cero</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> encender, cargar, escribir, conectar el WiFi, ajustar volumen y letra, e instalar aplicaciones.</p></div></details>
+<details class="tema" style="--borde:#1e9e4a;--fondo:#e7f6ec;--icono:#a9dfba"><summary><div class="ico">💬</div><h3>WhatsApp</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> enviar y responder mensajes, audios, fotos y documentos, y usar grupos.</p></div></details>
+<details class="tema" style="--borde:#e07b1f;--fondo:#fdf0e2;--icono:#f6cf9f"><summary><div class="ico">👨‍👩‍👧</div><h3>Videollamadas</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> guardar contactos y ver a su familia con cámara y micrófono.</p></div></details>
+<details class="tema" style="--borde:#d95f5f;--fondo:#fdecec;--icono:#f3b8b8"><summary><div class="ico">🛡️</div><h3>Seguridad</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> reconocer estafas, bloquear números y saber actuar ante un engaño o pérdida.</p></div></details>
+<details class="tema destacada-tema" style="--borde:#c98a12;--fondo:#fdf3df;--icono:#f7d98f"><summary><div class="ico">🪪</div><div style="flex:1"><h3>Trámites</h3><p class="visible">Gane tiempo desde casa. En muchos casos, sin desplazamientos ni filas.</p></div><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> usar estas herramientas paso a paso.</p><div class="recuadros"><div class="recuadro"><b>Cl@ve</b>identificarse en trámites públicos.<br><span class="tipo">App y web</span></div><div class="recuadro"><b>Mi Carpeta Ciudadana</b>consultar sus datos y gestiones.<br><span class="tipo">App y web</span></div></div><ul class="tramites">
+<li><b>Certificado digital:</b> identificarse y firmar.<span class="tipo">Ordenador y móvil</span></li>
+<li><b>MiDNI:</b> DNI en el móvil.<span class="tipo">App</span></li>
+<li><b>Madrid Móvil:</b> trámites y citas municipales.<span class="tipo">App</span></li>
+<li><b>Cuenta Digital:</b> gestiones y avisos de la Comunidad.<span class="tipo">App y web</span></li>
+<li><b>Cita Sanitaria Madrid:</b> citas médicas.<span class="tipo">App y web</span></li>
+<li><b>Tarjeta Sanitaria Virtual:</b> tarjeta en el móvil.<span class="tipo">App</span></li>
+<li><b>Mi Tarjeta Transporte:</b> recargas y abono.<span class="tipo">App</span></li>
+<li><b>Agencia Tributaria:</b> impuestos.<span class="tipo">App y web</span></li>
+<li><b>Seguridad Social e Importass:</b> pensiones y vida laboral.<span class="tipo">App y web</span></li>
+<li><b>miDGT:</b> carné, vehículo y multas.<span class="tipo">App</span></li>
+<li><b>Cita Previa AGE:</b> citas en oficinas estatales.<span class="tipo">App y web</span></li>
+<li><b>DEHú:</b> notificaciones oficiales.<span class="tipo">Web y app</span></li>
+</ul><p class="no-oficial">Enseñanza particular, no oficial.</p></div></details>
+<details class="tema" style="--borde:#159a9c;--fondo:#e6f6f6;--icono:#a8dddd"><summary><div class="ico">🏥</div><h3>Salud</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> pedir, cambiar o anular citas médicas y usar su tarjeta sanitaria.</p></div></details>
+<details class="tema" style="--borde:#7b4fa6;--fondo:#f3ecfa;--icono:#cdb0ec"><summary><div class="ico">🗓️</div><h3>Calendario</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> anotar citas y crear avisos, alarmas y notas.</p></div></details>
+<details class="tema" style="--borde:#6b8e23;--fondo:#f0f5e2;--icono:#c9d9a3"><summary><div class="ico">🧭</div><h3>Mapas</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> buscar direcciones, guardar lugares, seguir rutas y compartir ubicación.</p></div></details>
+<details class="tema" style="--borde:#d96a9b;--fondo:#fdeef4;--icono:#f4bfd4"><summary><div class="ico">📷</div><h3>Fotos</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> hacer, ordenar, enviar y guardar fotos, y liberar espacio.</p></div></details>
+<details class="tema" style="--borde:#c9a227;--fondo:#fdf8df;--icono:#f0df9a"><summary><div class="ico">🛒</div><h3>Dinero y compras</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> consultar el banco, usar Bizum, comprar, devolver y revisar facturas.</p></div></details>
+<details class="tema" style="--borde:#5f7d95;--fondo:#edf2f6;--icono:#b8c9d6"><summary><div class="ico">🧩</div><h3>Ayuda puntual</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> configurar un móvil nuevo, recuperar claves y resolver problemas de batería o memoria.</p></div></details>
+<details class="tema" style="--borde:#f08080;--fondo:#fff0f0;--icono:#f8c1c1"><summary><div class="ico">🎵</div><h3>Entretenimiento</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> usar YouTube, radio, música, prensa y televisión.</p></div></details>
+<details class="tema" style="--borde:#9b7ed9;--fondo:#f2eefc;--icono:#d3c4f2"><summary><div class="ico">🤖</div><h3>Inteligencia artificial</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> preguntar hablando, redactar, traducir y comprobar respuestas.</p></div></details>
+<details class="tema" style="--borde:#a68a64;--fondo:#f7f1e6;--icono:#dcc7a8"><summary><div class="ico">💻</div><h3>Ordenador, opcional</h3><span class="flecha-abrir">⌄</span></summary><div class="dentro"><p><span class="aprendera">Aprenderá a:</span> usar internet, correo, documentos e impresora.</p></div></details>
 </div></section>
 <section id="precios"><div class="cab"><div><h2>Inversión</h2><p class="nota">Valor de su inversión, sin permanencia.</p></div><div class="flechas"><button class="flecha" data-mueve="preciosCarrusel" data-dir="-1" aria-label="Inversión anterior">‹</button><button class="flecha" data-mueve="preciosCarrusel" data-dir="1" aria-label="Inversión siguiente">›</button></div></div>
 <div class="carrusel" id="preciosCarrusel">
-<article class="tarjeta"><h3>Primera clase</h3><div class="precio">30 €</div><p>90 minutos para conocernos y empezar.</p></article>
+<article class="tarjeta"><h3>Primera clase</h3><div class="precio">30 €</div><p>75 minutos para conocernos y empezar.</p></article>
 <article class="tarjeta destacada"><span class="etiqueta">Recomendado</span><h3>Bono de 4 clases</h3><div class="precio">110 €</div><p>Para avanzar con continuidad.</p></article>
 <article class="tarjeta"><h3>Bono de 8 clases</h3><div class="precio">200 €</div><p>Para ganar soltura y confianza.</p></article>
 <article class="tarjeta"><h3>Acompañamiento mensual</h3><div class="precio">35 €<small>/mes</small></div><p>Apoyo continuo, sin permanencia.</p></article>
@@ -85,7 +155,7 @@ section{padding:38px 0 4px;scroll-margin-top:84px}.cab{display:flex;align-items:
 <details><summary>¿Es seguro?</summary><p>Sí. Nunca le pediré claves ni datos bancarios; aprenderá a protegerlos.</p></details>
 <details><summary>¿Puede apuntarle un familiar?</summary><p>Claro. Puede escribirme por WhatsApp y lo organizamos juntos.</p></details>
 </div></section>
-<footer><p><strong>Luis Eduardo Chaparro Ch</strong></p><p>Capacitación Digital en Madrid</p><p><a href="tel:+34650362108">650 362 108</a> · <a href="tel:+34610735953">610 73 59 53</a> · <a href="https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/">Portafolio</a></p></footer>
+<footer><p><strong>Luis Eduardo Chaparro Ch</strong></p><p>Capacitación Digital en Madrid</p><p><a href="tel:+34650362108">650 362 108</a> · <a href="https://thepublicitystorm-prog.github.io/portafolio-eduardo-chaparro/">Portafolio</a></p></footer>
 </main>
 <a class="whatsapp" href="https://wa.me/34650362108?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases" aria-label="Escribir por WhatsApp" title="WhatsApp">✆</a>
 <script>
@@ -117,4 +187,17 @@ document.querySelectorAll('.carrusel').forEach(c=>{
 document.querySelectorAll('[data-mueve]').forEach(b=>b.addEventListener('click',()=>{const c=document.getElementById(b.dataset.mueve);if(c._pausar)c._pausar();c.scrollBy({left:Number(b.dataset.dir)*c.clientWidth*.82,behavior:'smooth'});if(c._soltar)c._soltar()}));
 let audio=null;const boton=document.getElementById('escuchar');
 boton.addEventListener('click',async()=>{try{if(!audio){boton.textContent='Cargando…';const t=await(await fetch(repo+'asset-29.b64')).text();audio=new Audio('data:audio/mpeg;base64,'+t.trim());audio.addEventListener('ended',()=>boton.textContent='▶ Escuchar presentación')}if(audio.paused){await audio.play();boton.textContent='❚❚ Pausar audio'}else{audio.pause();boton.textContent='▶ Escuchar presentación'}}catch(e){boton.textContent='Audio no disponible'}});
+
+document.querySelectorAll('details.tema').forEach(d=>{
+  const dentro=d.querySelector('.dentro');
+  d.querySelector('summary').addEventListener('click',e=>{
+    e.preventDefault();
+    if(d.open){
+      dentro.animate([{height:dentro.offsetHeight+'px',opacity:1},{height:'0px',opacity:0}],{duration:320,easing:'ease'}).onfinish=()=>{d.open=false};
+    }else{
+      d.open=true;
+      dentro.animate([{height:'0px',opacity:0},{height:dentro.offsetHeight+'px',opacity:1}],{duration:380,easing:'ease'});
+    }
+  });
+});
 </script></body></html>
